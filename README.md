@@ -2,24 +2,51 @@
 #### Video Demo:  <https://youtu.be/RxxekvGP6e4>
 #### Description:
 
-# introduction:
-my CS50 harvard final project is a web application that i used languages like html , python and css.CS50 MAIL is what i coded to create a email-based website. With a whole bunch of html files and an app.py ,ive managed to make it work successfully which makes it able to allow you to do many things.
+# Introduction:
+CS50 Mail is my final project for Harvard University's CS50x course. It is a web-based email application that I independently developed using Python, HTML and CSS.
 
-# how it works:
-In the terminal cd project/ flask run,you are able to click on a link which will take you to a page in microsoft edge or safari. This is my email-based website which will show you a login and register page. If you go ahead and click on register,it will take you to a page in which you are prompted for a email and passwords which you need to create and confirm.The passwords cannot be different or used before.If this happens,you will have a return apology on the register or login page.
+By combining multiple HTML templates, a Python application (app.py) and a CSS stylesheet, I created a functional email platform that allows users to register, log in, compose, send, receive and manage emails.
 
-# the main code
- Once that is done,you can click register just under the confirm password and your account is made which would take you to another page . It will automatically redirect you to a a page which is called sent. This page is empty at the moment and will change when we click on the compose button which is the next step.Composing is the way you writte emails to people .You can compose to other people that have accounts by clicking on the button compose, which will redirect you to a new page with details which you need to fill in like who it is from,who it is sent to , the subject and the body which is the details of the actual email that you are sending to that specific person .You can also reply to emails people sent you by going to inbox then view the email you want to reply to and you may reply by composing an email back to the person . After you wrote your emails and replies,you can view it . You can also log out with your account saved and all details like the emails that you wrote and the emails that you have recieved from others which is located in your inbox. Whenever you which to login again you will only be prompted to give youre existing accounts email and password and you can then login
+# How it Works:
+To run the application, navigate to the project directory in the terminal and execute:
+
+cd project
+flask run
+
+Flask launches the application locally and provides a link that opens the website in a browser.
+
+Users are first presented with login and registration pages. New users can create an account by entering an email address and password, then confirming their password. The application checks that the passwords match and that the account details meet the registration requirements. If something is incorrect, an error message is displayed.
+
+Once registered, users are redirected to their account, where they can access their sent emails, inbox and other features.
+
+# Main Features
+Composing Emails - Users can compose emails by selecting the Compose button. This opens a form where they enter the sender, recipient, subject and message body. Emails can be sent to other registered users.
+
+Inbox and Replies - Received emails appear in the Inbox. Users can open individual messages to read their contents and reply to the sender.
+
+Sent Emails - The Sent section stores emails that users have previously sent, allowing them to revisit their correspondence.
+
+Account Management - Users can log out and return later using their existing email address and password. Their accounts and stored email correspondence remain available when they log back in.
+
+
 
  // Place your settings in this file to overwrite default and user settings.
 {
   "markdown.styles": ["Style.css"]
 }
 
- # how I created it
- 1. I used html format to create a code by using buttons and form actions to create many things like compose,reply,inbox,sent and much more
- 2. I then used style.css (css file) to create style and layout in my code
- 3. I further used a python file called app.py to actually implement my code using the templates and redirecting
+ # How I created it
+HTML: I created the individual pages and forms using HTML, incorporating buttons and form actions for features such as composing, replying, accessing the inbox and viewing sent emails.
 
- # why I chose CS50 MAIL
- It is quite cool in my opinion that i can send mail from an email-based website rather than downloading apps. All your credentials being remembered and no limit to how much you can write. I feel like communication is key and if seeing passed emails can benifit someone with a device with less storage,it is a good thing.
+CSS: I used a stylesheet (style.css) to control the application's appearance, styling and layout.
+
+Python and Flask: I developed app.py to implement the application's functionality, connect the different pages through templates and manage navigation and redirects.
+
+An important part of development was integrating the individual subroutines I had written into one functioning application. I developed smaller components independently before connecting them, allowing each to serve a distinct purpose within the larger program.
+
+ # Why I Chose CS50 MAIL
+ I wanted to explore how an email platform could be built from the ground up rather than relying entirely on existing applications.
+
+I find it particularly interesting that separate components of code can work together to enable communication. Having access to previous correspondence also allows users to revisit important information without relying on multiple applications.
+
+Ultimately, CS50 Mail gave me an opportunity to turn what I had learned through CS50x into a functional application while developing a deeper appreciation for how different parts of a program interact.
